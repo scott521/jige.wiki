@@ -1,6 +1,6 @@
 
 
-### **[官网](http://jg.lkum.cn/)**       **### [注册](http://jg.lkum.cn/auth/register)**
+### **[官网](http://ss.lt8.me/)**       **### [注册](http://ss.lt8.me/auth/register)**
 
 ***
 

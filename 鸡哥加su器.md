@@ -5,7 +5,7 @@
 ***
 
 
-tg群：[https://weavi.com/16215962](https://weavi.com/16215962)
+tg群：[http://www.05a.me/?thread-106.htm](http://www.05a.me/?thread-106.htm)
 
 ***
 

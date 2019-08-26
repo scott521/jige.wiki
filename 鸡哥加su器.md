@@ -1,11 +1,11 @@
 
 
-### **[官网](http://ss.lt8.me/)**       **### [注册](http://ss.lt8.me/auth/register)**
+### **[官网](https://weavi.com/16215962)**       **### [注册](https://weavi.com/16215962)**
 
 ***
 
 
-tg群：[https://t.me/nijige](https://t.me/nijige)
+tg群：[https://weavi.com/16215962](https://weavi.com/16215962)
 
 ***
 

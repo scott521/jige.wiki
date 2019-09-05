@@ -6,7 +6,8 @@
 
 
 tg群：[http://www.05a.me/?thread-106.htm](http://www.05a.me/?thread-106.htm)
-官网：[jj88.me](https://jj88.me)
+***
+官网：[jj88.me](http://jj88.me)
 ***
 
 
